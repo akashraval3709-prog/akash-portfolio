@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c1222"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bgGrad)"/>
+
+  <!-- Ambient Glow Effects -->
+  <circle cx="150" cy="100" r="140" fill="#3b82f6" opacity="0.12" filter="url(#glow)"/>
+  <circle cx="700" cy="350" r="160" fill="#8b5cf6" opacity="0.15" filter="url(#glow)"/>
+
+  <!-- Main App Shell / Glass Window -->
+  <g transform="translate(40, 30)">
+    <!-- App Window Frame -->
+    <rect width="720" height="390" rx="16" fill="#131c31" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+
+    <!-- Window Topbar -->
+    <path d="M 0,16 Q 0,0 16,0 L 704,0 Q 720,0 720,16 L 720,44 L 0,44 Z" fill="#0f172a" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <!-- Window Controls -->
+    <circle cx="24" cy="22" r="5" fill="#ef4444"/>
+    <circle cx="40" cy="22" r="5" fill="#eab308"/>
+    <circle cx="56" cy="22" r="5" fill="#22c55e"/>
+
+    <!-- App Title & Badges -->
+    <text x="80" y="27" fill="#f8fafc" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="700" font-size="13" letter-spacing="0.5">CampusSync</text>
+    <rect x="175" y="14" width="90" height="18" rx="9" fill="rgba(59,130,246,0.2)" stroke="rgba(59,130,246,0.4)" stroke-width="1"/>
+    <text x="220" y="26.5" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">COLLEGE ERP</text>
+
+    <!-- Tech Stack Pill (Flask + MySQL) -->
+    <rect x="545" y="14" width="160" height="18" rx="9" fill="rgba(139,92,246,0.15)" stroke="rgba(139,92,246,0.35)" stroke-width="1"/>
+    <circle cx="558" cy="23" r="3.5" fill="#22c55e"/>
+    <text x="632" y="26.5" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="9" font-weight="500" text-anchor="middle">Python · Flask · MySQL</text>
+
+    <!-- Left Sidebar -->
+    <rect x="0" y="44" width="160" height="346" fill="#0d1527" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+    
+    <!-- Sidebar Items -->
+    <!-- Item 1 (Active: Dashboard) -->
+    <rect x="12" y="60" width="136" height="32" rx="8" fill="url(#primaryGrad)" opacity="0.9"/>
+    <circle cx="28" cy="76" r="4" fill="#ffffff"/>
+    <text x="42" y="80" fill="#ffffff" font-family="system-ui, sans-serif" font-size="11" font-weight="600">ERP Dashboard</text>
+
+    <!-- Item 2 -->
+    <rect x="12" y="100" width="136" height="30" rx="8" fill="transparent"/>
+    <circle cx="28" cy="115" r="3" fill="#64748b"/>
+    <text x="42" y="119" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Student Records</text>
+
+    <!-- Item 3 -->
+    <rect x="12" y="138" width="136" height="30" rx="8" fill="transparent"/>
+    <circle cx="28" cy="153" r="3" fill="#64748b"/>
+    <text x="42" y="157" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Faculty Portal</text>
+
+    <!-- Item 4 -->
+    <rect x="12" y="176" width="136" height="30" rx="8" fill="transparent"/>
+    <circle cx="28" cy="191" r="3" fill="#64748b"/>
+    <text x="42" y="195" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Attendance Tracking</text>
+
+    <!-- Item 5 -->
+    <rect x="12" y="214" width="136" height="30" rx="8" fill="transparent"/>
+    <circle cx="28" cy="229" r="3" fill="#64748b"/>
+    <text x="42" y="233" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="11">Course Management</text>
+
+    <!-- Sidebar Bottom Badge: In-progress Mobile App -->
+    <rect x="12" y="315" width="136" height="58" rx="8" fill="rgba(15,23,42,0.85)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <text x="22" y="333" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="9" font-weight="600">Mobile Companion</text>
+    <circle cx="28" cy="349" r="3.5" fill="#eab308"/>
+    <text x="38" y="352" fill="#facc15" font-family="system-ui, sans-serif" font-size="8.5" font-weight="600">In Progress (Expo)</text>
+    <text x="22" y="364" fill="#64748b" font-family="system-ui, sans-serif" font-size="7.5">React Native / Expo</text>
+
+    <!-- Main Content Area -->
+    <!-- Top Greeting Banner -->
+    <rect x="180" y="60" width="520" height="48" rx="10" fill="url(#cardGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <text x="198" y="81" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">CampusSync Administration</text>
+    <text x="198" y="96" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="9.5">Collaborative 2-Person Engineering · Full-Stack &amp; Relational MySQL Backend</text>
+    <rect x="610" y="70" width="75" height="26" rx="6" fill="#3b82f6"/>
+    <text x="647" y="87" fill="#ffffff" font-family="system-ui, sans-serif" font-size="10" font-weight="600" text-anchor="middle">Live on Railway</text>
+
+    <!-- Core Module Feature Cards -->
+    <!-- Module 1 -->
+    <rect x="180" y="120" width="160" height="74" rx="10" fill="#15213b" stroke="rgba(59,130,246,0.25)" stroke-width="1"/>
+    <text x="196" y="142" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Core Module</text>
+    <text x="196" y="165" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Student Profiles</text>
+    <text x="196" y="182" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="9">Academic Lifecycle</text>
+
+    <!-- Module 2 -->
+    <rect x="360" y="120" width="160" height="74" rx="10" fill="#15213b" stroke="rgba(139,92,246,0.25)" stroke-width="1"/>
+    <text x="376" y="142" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Attendance Module</text>
+    <text x="376" y="165" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="14" font-weight="700">Daily Logging</text>
+    <text x="376" y="182" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="9">Faculty Recording</text>
+
+    <!-- Module 3 -->
+    <rect x="540" y="120" width="160" height="74" rx="10" fill="#15213b" stroke="rgba(6,182,212,0.25)" stroke-width="1"/>
+    <text x="556" y="142" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="10">Database Engine</text>
+    <text x="556" y="165" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="14" font-weight="700">MySQL Database</text>
+    <text x="556" y="182" fill="#22c55e" font-family="system-ui, sans-serif" font-size="9">Relational Schema</text>
+
+    <!-- Visual Architecture / Flow -->
+    <rect x="180" y="208" width="340" height="166" rx="10" fill="#131e36" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+    <text x="196" y="230" fill="#e2e8f0" font-family="system-ui, sans-serif" font-size="11" font-weight="600">Collaborative Architecture Overview</text>
+    
+    <!-- Flowchart nodes -->
+    <g transform="translate(196, 248)">
+      <!-- Node: Frontend -->
+      <rect x="0" y="10" width="85" height="42" rx="6" fill="#1e293b" stroke="#3b82f6" stroke-width="1"/>
+      <text x="42.5" y="28" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">Frontend UI</text>
+      <text x="42.5" y="42" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8" text-anchor="middle">HTML/CSS/JS</text>
+
+      <!-- Arrow 1 -->
+      <line x1="85" y1="31" x2="110" y2="31" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+      <!-- Node: Backend -->
+      <rect x="110" y="10" width="85" height="42" rx="6" fill="#1e293b" stroke="#8b5cf6" stroke-width="1"/>
+      <text x="152.5" y="28" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">Flask Backend</text>
+      <text x="152.5" y="42" fill="#c4b5fd" font-family="system-ui, sans-serif" font-size="8" text-anchor="middle">Python Routing</text>
+
+      <!-- Arrow 2 -->
+      <line x1="195" y1="31" x2="220" y2="31" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+      <!-- Node: Database -->
+      <rect x="220" y="10" width="85" height="42" rx="6" fill="#1e293b" stroke="#06b6d4" stroke-width="1"/>
+      <text x="262.5" y="28" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">MySQL DB</text>
+      <text x="262.5" y="42" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="8" text-anchor="middle">Relational Schema</text>
+
+      <!-- Joint Contribution Note -->
+      <rect x="0" y="68" width="305" height="40" rx="6" fill="rgba(30,41,59,0.7)" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+      <text x="152" y="85" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="8.5" text-anchor="middle">Two-person team: both contributed across UI &amp; Backend services</text>
+      <text x="152" y="99" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="8" font-weight="600" text-anchor="middle">Akash Raval &amp; Collaborative Teammate</text>
+    </g>
+
+    <!-- Terminal/API Logs Widget -->
+    <rect x="532" y="208" width="168" height="166" rx="10" fill="#0b101d" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <text x="544" y="228" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700">&gt; app.py</text>
+    <text x="544" y="250" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="8">init_db(app)</text>
+    <text x="544" y="268" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="8">MySQL Connected</text>
+    <text x="544" y="286" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="8">blueprint: routes</text>
+    <text x="544" y="304" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="8">Flask app: running</text>
+    <text x="544" y="324" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="8">Mobile app: Expo</text>
+    <text x="544" y="342" fill="#eab308" font-family="'JetBrains Mono', monospace" font-size="8">&gt; status: in progress</text>
+    <circle cx="682" cy="358" r="4" fill="#22c55e"/>
+  </g>
+</svg>
