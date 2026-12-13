@@ -446,6 +446,28 @@
     return TECH_ICONS[fallbackKey] || TECH_ICONS.code;
   }
 
+  function getApiBase() {
+    if (window.AR_API_BASE) return String(window.AR_API_BASE).replace(/\/+$/, '');
+    const loc = window.location || {};
+    const host = String(loc.hostname || '').toLowerCase();
+    if (['5500', '5501'].includes(String(loc.port))) {
+      return `${loc.protocol}//${loc.hostname}:8001`;
+    }
+    if (host.endsWith('akash-portfolio-cok.pages.dev') || host.endsWith('.github.io')) {
+      return 'https://portfolio-admin-jmrw.onrender.com';
+    }
+    return '';
+  }
+
+  const HOME_API_BASE = getApiBase();
+
+  function resolveMediaUrl(url) {
+    if (!url) return '';
+    if (/^https?:\/\//i.test(url) || url.startsWith('data:')) return url;
+    if (url.startsWith('/api/') && HOME_API_BASE) return `${HOME_API_BASE}${url}`;
+    return url;
+  }
+
   function applyHomePayload(data) {
     if (!data) return;
     const p = data.profile;
@@ -457,7 +479,7 @@
       const bio = $('#home-bio');
       if (bio) bio.innerHTML = renderRichBio(p.hero_bio);
       const img = $('#home-portrait-img');
-      if (img && p.portrait_image) img.src = p.portrait_image;
+      if (img && p.portrait_image) img.src = resolveMediaUrl(p.portrait_image);
       const cn = $('#home-card-name');
       if (cn) cn.textContent = p.card_name;
       const cl = $('#home-card-loc');
@@ -550,7 +572,7 @@
         (flag.github_url ? `<a href="${escHtml(flag.github_url)}" target="_blank" rel="noopener noreferrer" class="btn sm">GitHub ↗</a>` : '');
       flagCard.innerHTML = `
         <div class="project-shot">
-          <img src="${escHtml(flag.image_url)}" alt="${escHtml(flag.title)}" width="800" height="450" loading="lazy">
+          <img src="${escHtml(resolveMediaUrl(flag.image_url))}" alt="${escHtml(flag.title)}" width="800" height="450" loading="lazy">
         </div>
         <div>
           <span class="eyebrow" style="margin-bottom:12px;">${escHtml(flag.kicker)}</span>
@@ -563,11 +585,7 @@
   }
 
   if ($('#home-eyebrow') && typeof fetch === 'function') {
-    const loc = window.location || {};
-    const apiBase =
-      window.AR_API_BASE ||
-      (['5500', '5501'].includes(String(loc.port)) ? `${loc.protocol}//${loc.hostname}:8001` : '');
-    fetch(`${apiBase}/api/home`, { cache: 'no-store' })
+    fetch(`${HOME_API_BASE}/api/home`, { cache: 'no-store' })
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
         if (data && data.profile) applyHomePayload(data);
