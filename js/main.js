@@ -520,14 +520,22 @@
     // Floating dock across all 6 pages
     const dLi = $('.uiv-ftip-wrap.is-linkedin .uiv-ftip-icon');
     if (dLi && p.linkedin_url) dLi.href = p.linkedin_url;
+    const dLiImg = $('.uiv-ftip-wrap.is-linkedin .uiv-ftip-avatar img');
+    if (dLiImg && p.linkedin_avatar) dLiImg.src = resolveMediaUrl(p.linkedin_avatar);
+    const dLiName = $('.uiv-ftip-wrap.is-linkedin .uiv-ftip-name');
+    if (dLiName && p.linkedin_name) dLiName.textContent = p.linkedin_name;
     const dLiHead = $('.uiv-ftip-wrap.is-linkedin .uiv-ftip-handle');
     if (dLiHead && p.linkedin_headline) dLiHead.textContent = p.linkedin_headline;
     const dLiStats = $('.uiv-ftip-wrap.is-linkedin .uiv-ftip-about');
     if (dLiStats && p.linkedin_stats) dLiStats.textContent = p.linkedin_stats;
     const dWa = $('.uiv-ftip-wrap.is-whatsapp .uiv-ftip-icon');
     if (dWa && waHref) dWa.href = waHref;
+    const dWaName = $('.uiv-ftip-wrap.is-whatsapp .uiv-ftip-name');
+    if (dWaName && p.linkedin_name) dWaName.textContent = p.linkedin_name;
     const dWaNum = $('.uiv-ftip-wrap.is-whatsapp .uiv-ftip-handle');
     if (dWaNum && waDisplay) dWaNum.textContent = waDisplay;
+    const dWaNote = $('.uiv-ftip-wrap.is-whatsapp .uiv-ftip-about');
+    if (dWaNote && p.whatsapp_note) dWaNote.textContent = p.whatsapp_note;
 
     // Contact page links if present
     const contactWrap = $('.contact-links');
