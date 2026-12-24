@@ -1014,9 +1014,25 @@
     });
   }
 
+  let snapshotPromise = null;
+  function getPublishedSnapshot() {
+    if (snapshotPromise) return snapshotPromise;
+    if (typeof fetch !== 'function') return Promise.resolve(null);
+    snapshotPromise = fetch('data/portfolio.json', { cache: 'no-cache' })
+      .then((res) => {
+        const ct = (res.headers.get('content-type') || '').toLowerCase();
+        if (!res.ok || (!ct.includes('application/json') && !ct.includes('text/plain'))) return null;
+        return res.json();
+      })
+      .catch(() => null);
+    return snapshotPromise;
+  }
+
   function hydrateWithCache(cacheKey, endpoint, applyFn, isValidFn) {
     const storageKey = 'ar-swr:' + cacheKey;
     let lastJson = '';
+    let cachedTs = 0;
+    let cachedSource = '';
 
     try {
       const raw = localStorage.getItem(storageKey);
@@ -1025,6 +1041,8 @@
         const cachedData = parsed && parsed.data !== undefined ? parsed.data : null;
         if (cachedData && (!isValidFn || isValidFn(cachedData))) {
           lastJson = JSON.stringify(cachedData);
+          cachedTs = Number(parsed.ts || 0);
+          cachedSource = String(parsed.source || '');
           applyFn(cachedData);
           hydrateMediaCacheInDom();
         }
@@ -1033,6 +1051,27 @@
 
     if (typeof fetch !== 'function') return;
 
+    // Tier 2 (~40ms Cloudflare Pages CDN, zero Render sleep dependency)
+    getPublishedSnapshot().then((snap) => {
+      if (!snap || !snap[cacheKey]) return;
+      const snapData = snap[cacheKey];
+      const snapTs = Number(snap.published_at || 0);
+      if (isValidFn && !isValidFn(snapData)) return;
+      if (cachedSource === 'live' && cachedTs > snapTs) return;
+      const snapJson = JSON.stringify(snapData);
+      try {
+        localStorage.setItem(storageKey, JSON.stringify({ ts: snapTs || Date.now(), source: 'snapshot', data: snapData }));
+      } catch (e) {}
+      if (snapJson !== lastJson) {
+        lastJson = snapJson;
+        cachedTs = snapTs;
+        cachedSource = 'snapshot';
+        applyFn(snapData);
+        hydrateMediaCacheInDom();
+      }
+    });
+
+    // Tier 3 (Background Render TiDB Live Sync)
     const url = `${HOME_API_BASE}${endpoint}`;
     const delays = [0, 4500, 10000, 18000];
     let attempt = 0;
@@ -1048,7 +1087,7 @@
           if (!data || (isValidFn && !isValidFn(data))) return;
           const nextJson = JSON.stringify(data);
           try {
-            localStorage.setItem(storageKey, JSON.stringify({ ts: Date.now(), data }));
+            localStorage.setItem(storageKey, JSON.stringify({ ts: Date.now(), source: 'live', data }));
           } catch (e) {}
           if (nextJson !== lastJson) {
             lastJson = nextJson;
