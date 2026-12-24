@@ -1,0 +1,910 @@
+{
+  "published_at": 1798082403914,
+  "home": {
+    "profile": {
+      "id": 1,
+      "eyebrow_text": "Python & Web Developer · BCA Student · HNGU",
+      "hero_greeting": "Hi, I’m",
+      "hero_name": "Akash Raval",
+      "hero_tagline": "— crafting reliable Python & web systems.",
+      "hero_bio": "BCA undergraduate at Smt. B. K. Mehta I.T. Centre, HNGU (Graduating 2027 · CGPA 7.43). Focused on **Python Backend Development**, relational databases, and clean web interfaces—currently a Full Stack Web Development Intern at **Telent AI** and co-creator of **CampusSync**.",
+      "portrait_image": "images/Akash-studio.jpg",
+      "card_name": "Akash R Raval",
+      "card_location": "Deesa, Gujarat · Remote OK",
+      "badge_text": "Open to Work",
+      "badge_live": true,
+      "code_focus_label": "focus:",
+      "code_focus_text": "REST APIs · Flask · FastAPI",
+      "code_status_text": "200 OK",
+      "footer_bio": "Python & Web Developer. BCA student at Smt. B.K. Mehta I.T. Centre (HNGU), building Flask and MySQL web applications.",
+      "email": "akashraval3709@gmail.com",
+      "whatsapp_number": "919328976260",
+      "whatsapp_note": "Chat on WhatsApp · Deesa, Gujarat",
+      "location_text": "Deesa, Gujarat, India",
+      "linkedin_url": "https://linkedin.com/in/akash-raval-a04809398/",
+      "linkedin_name": "Akash Raval",
+      "linkedin_avatar": "images/Akash.jpg",
+      "linkedin_headline": "Full Stack Intern · Telent AI",
+      "linkedin_stats": "1,646 Followers · 500+ Connections",
+      "github_url": "https://github.com/akashraval3709-prog"
+    },
+    "tech_items": [
+      {
+        "id": 1,
+        "name": "Python",
+        "icon_key": "python",
+        "custom_svg": "",
+        "sort_order": 1,
+        "is_active": true
+      },
+      {
+        "id": 2,
+        "name": "Flask",
+        "icon_key": "flask",
+        "custom_svg": "",
+        "sort_order": 2,
+        "is_active": true
+      },
+      {
+        "id": 3,
+        "name": "FastAPI",
+        "icon_key": "fastapi",
+        "custom_svg": "",
+        "sort_order": 3,
+        "is_active": true
+      },
+      {
+        "id": 4,
+        "name": "MySQL",
+        "icon_key": "mysql",
+        "custom_svg": "",
+        "sort_order": 4,
+        "is_active": true
+      },
+      {
+        "id": 5,
+        "name": "SQLAlchemy",
+        "icon_key": "sqlalchemy",
+        "custom_svg": "",
+        "sort_order": 5,
+        "is_active": true
+      }
+    ],
+    "stats": [
+      {
+        "id": 1,
+        "value_text": "4",
+        "label_text": "Real Projects",
+        "sort_order": 1,
+        "is_active": true
+      },
+      {
+        "id": 2,
+        "value_text": "Telent AI",
+        "label_text": "Full Stack Intern",
+        "sort_order": 2,
+        "is_active": true
+      },
+      {
+        "id": 3,
+        "value_text": "2027 · 7.43",
+        "label_text": "BCA Grad · CGPA",
+        "sort_order": 3,
+        "is_active": true
+      }
+    ],
+    "directory_cards": [
+      {
+        "id": 1,
+        "kicker": "About & Education",
+        "title": "BCA at HNGU",
+        "description": "Smt. B.K. Mehta I.T. Centre, Palanpur (2024–2027, CGPA 7.43), collaborative project work & goals.",
+        "link_text": "Read About Me →",
+        "href": "about.html",
+        "sort_order": 1,
+        "is_active": true
+      },
+      {
+        "id": 2,
+        "kicker": "Technical Stack",
+        "title": "Skills Matrix",
+        "description": "Python, Flask, MySQL, Java, C#, .NET, C, PHP, JavaScript, HTML5, CSS3, Git & GitHub.",
+        "link_text": "Explore Skills →",
+        "href": "about.html#skills",
+        "sort_order": 2,
+        "is_active": true
+      },
+      {
+        "id": 3,
+        "kicker": "Credentials",
+        "title": "Certificates",
+        "description": "2-Day Ethical Hacking Workshop — issued by Dept. of Computer & IT, HNGU (March 2026).",
+        "link_text": "View Certificates →",
+        "href": "certificates.html",
+        "sort_order": 3,
+        "is_active": true
+      },
+      {
+        "id": 4,
+        "kicker": "2 ATS Versions",
+        "title": "Resume & PDF",
+        "description": "Role-tailored Python Developer & Web Developer resumes with instant PDF download & print.",
+        "link_text": "Open Resume →",
+        "href": "resume.html",
+        "sort_order": 4,
+        "is_active": true
+      }
+    ],
+    "flagship": {
+      "id": 1,
+      "section_title_prefix": "Flagship Project:",
+      "section_title_em": "CampusSync",
+      "kicker": "Main Project · Collaborative 2-Person Team",
+      "title": "CampusSync – College ERP System",
+      "description": "Built collaboratively by two team members working across both frontend interfaces and backend services. Includes separate student, faculty, and admin portals—covering QR-based attendance, internal marks entry, campus notices, and OTP-verified old-student results. Companion React Native / Expo mobile app is currently in progress.",
+      "image_url": "images/CampusSync.svg",
+      "tags_csv": "Python, Flask, MySQL, Railway",
+      "tags": [
+        "Python",
+        "Flask",
+        "MySQL",
+        "Railway"
+      ],
+      "live_url": "https://campus-sync.up.railway.app/",
+      "github_url": "https://github.com/akashraval3709-prog/CampusSync",
+      "is_featured": true,
+      "sort_order": 1
+    }
+  },
+  "site": {
+    "profile": {
+      "id": 1,
+      "eyebrow_text": "Python & Web Developer · BCA Student · HNGU",
+      "hero_greeting": "Hi, I’m",
+      "hero_name": "Akash Raval",
+      "hero_tagline": "— crafting reliable Python & web systems.",
+      "hero_bio": "BCA undergraduate at Smt. B. K. Mehta I.T. Centre, HNGU (Graduating 2027 · CGPA 7.43). Focused on **Python Backend Development**, relational databases, and clean web interfaces—currently a Full Stack Web Development Intern at **Telent AI** and co-creator of **CampusSync**.",
+      "portrait_image": "images/Akash-studio.jpg",
+      "card_name": "Akash R Raval",
+      "card_location": "Deesa, Gujarat · Remote OK",
+      "badge_text": "Open to Work",
+      "badge_live": true,
+      "code_focus_label": "focus:",
+      "code_focus_text": "REST APIs · Flask · FastAPI",
+      "code_status_text": "200 OK",
+      "footer_bio": "Python & Web Developer. BCA student at Smt. B.K. Mehta I.T. Centre (HNGU), building Flask and MySQL web applications.",
+      "email": "akashraval3709@gmail.com",
+      "whatsapp_number": "919328976260",
+      "whatsapp_note": "Chat on WhatsApp · Deesa, Gujarat",
+      "location_text": "Deesa, Gujarat, India",
+      "linkedin_url": "https://linkedin.com/in/akash-raval-a04809398/",
+      "linkedin_name": "Akash Raval",
+      "linkedin_avatar": "images/Akash.jpg",
+      "linkedin_headline": "Full Stack Intern · Telent AI",
+      "linkedin_stats": "1,646 Followers · 500+ Connections",
+      "github_url": "https://github.com/akashraval3709-prog"
+    }
+  },
+  "about": {
+    "profile": {
+      "id": 1,
+      "portrait_image": "images/Akash.jpg",
+      "card_name": "Akash R Raval",
+      "card_badge": "BCA · HNGU 2024–2027",
+      "card_subtitle": "Full Stack Web Intern @ Telent AI · Palanpur, Gujarat",
+      "lead_paragraph": "I’m a BCA (Semester 6) undergraduate at Smt. B. K. Mehta I.T. Centre, Palanpur (HNGU), graduating in 2027 with a 7.43 CGPA — focused on building practical, well-structured software.",
+      "body_paragraph_1": "My primary focus is **Python Backend Development**: designing server-side logic and RESTful APIs with **Flask**, modeling relational data in **MySQL**, and pairing them with responsive web interfaces. Alongside full-stack development, I explore Cybersecurity fundamentals and practice across Python, JavaScript, and C# (.NET).",
+      "body_paragraph_2": "In **CampusSync**, our College ERP web application deployed on Railway, I worked in a collaborative two-person team where both of us contributed across frontend interfaces and the Flask/MySQL backend. We are currently building the companion React Native / Expo mobile app (still in progress).",
+      "exploring_kicker": "$ now_exploring --learning",
+      "exploring_title": "Web & Security Interests",
+      "exploring_tags_csv": "Full Stack Web Development, Cybersecurity, Ethical Hacking Basics, React Native (Expo)",
+      "exploring_tags": [
+        "Full Stack Web Development",
+        "Cybersecurity",
+        "Ethical Hacking Basics",
+        "React Native (Expo)"
+      ]
+    },
+    "pillars": [
+      {
+        "id": 1,
+        "kicker": "Core Focus",
+        "title": "Python Backend",
+        "description": "Server-side logic, Blueprints, FastAPI, SQLAlchemy ORM, and RESTful APIs.",
+        "href": "#skills",
+        "sort_order": 1,
+        "is_active": true
+      },
+      {
+        "id": 2,
+        "kicker": "Data Layer",
+        "title": "MySQL & MS SQL",
+        "description": "Relational table modeling, SQL queries, and secure backend connector integration.",
+        "href": "#skills",
+        "sort_order": 2,
+        "is_active": true
+      },
+      {
+        "id": 3,
+        "kicker": "Team & Internship",
+        "title": "Telent AI & CampusSync",
+        "description": "Building EDUSPEARE at Telent AI (Nov 2026) and collaborative CampusSync ERP.",
+        "href": "projects.html",
+        "sort_order": 3,
+        "is_active": true
+      },
+      {
+        "id": 4,
+        "kicker": "Growth",
+        "title": "Always Learning",
+        "description": "Algorithms, C# .NET GUI apps, full-stack web tools, and ethical cybersecurity.",
+        "href": "#education",
+        "sort_order": 4,
+        "is_active": true
+      }
+    ],
+    "skill_categories": [
+      {
+        "id": 1,
+        "name": "Programming",
+        "subtitle": "Core languages & OOP",
+        "icon_key": "code",
+        "accent_color": "#3776ab",
+        "is_wide": true,
+        "is_primary": true,
+        "used_in_text": "Used in → CampusSync backend, C# WinForms GUI & academic OOP",
+        "tags": [
+          {
+            "name": "Python",
+            "icon_key": "python",
+            "color": "#3776ab",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "Java",
+            "icon_key": "",
+            "color": "#f89820",
+            "is_core": false,
+            "custom_svg": ""
+          },
+          {
+            "name": "C#",
+            "icon_key": "",
+            "color": "#9b4f96",
+            "is_core": false,
+            "custom_svg": ""
+          },
+          {
+            "name": ".NET",
+            "icon_key": "",
+            "color": "#512bd4",
+            "is_core": false,
+            "custom_svg": ""
+          },
+          {
+            "name": "C",
+            "icon_key": "",
+            "color": "#5c6bc0",
+            "is_core": false,
+            "custom_svg": ""
+          },
+          {
+            "name": "PHP",
+            "icon_key": "",
+            "color": "#777bb4",
+            "is_core": false,
+            "custom_svg": ""
+          },
+          {
+            "name": "JavaScript",
+            "icon_key": "javascript",
+            "color": "#eab308",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "OOP",
+            "icon_key": "",
+            "color": "#22c55e",
+            "is_core": false,
+            "custom_svg": ""
+          }
+        ],
+        "tags_json": "[{\"name\": \"Python\", \"icon_key\": \"python\", \"color\": \"#3776ab\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"Java\", \"icon_key\": \"\", \"color\": \"#f89820\", \"is_core\": false, \"custom_svg\": \"\"}, {\"name\": \"C#\", \"icon_key\": \"\", \"color\": \"#9b4f96\", \"is_core\": false, \"custom_svg\": \"\"}, {\"name\": \".NET\", \"icon_key\": \"\", \"color\": \"#512bd4\", \"is_core\": false, \"custom_svg\": \"\"}, {\"name\": \"C\", \"icon_key\": \"\", \"color\": \"#5c6bc0\", \"is_core\": false, \"custom_svg\": \"\"}, {\"name\": \"PHP\", \"icon_key\": \"\", \"color\": \"#777bb4\", \"is_core\": false, \"custom_svg\": \"\"}, {\"name\": \"JavaScript\", \"icon_key\": \"javascript\", \"color\": \"#eab308\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"OOP\", \"icon_key\": \"\", \"color\": \"#22c55e\", \"is_core\": false, \"custom_svg\": \"\"}]",
+        "sort_order": 1,
+        "is_active": true
+      },
+      {
+        "id": 2,
+        "name": "Backend",
+        "subtitle": "Server-side",
+        "icon_key": "server",
+        "accent_color": "#10b981",
+        "is_wide": false,
+        "is_primary": true,
+        "used_in_text": "Used in → CampusSync (Flask) & EDUSPEARE @ Telent AI",
+        "tags": [
+          {
+            "name": "Flask",
+            "icon_key": "flask",
+            "color": "#06b6d4",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "FastAPI",
+            "icon_key": "fastapi",
+            "color": "#10b981",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "SQLAlchemy",
+            "icon_key": "sqlalchemy",
+            "color": "#f59e0b",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "REST APIs",
+            "icon_key": "",
+            "color": "#22c55e",
+            "is_core": false,
+            "custom_svg": ""
+          },
+          {
+            "name": "Jinja2",
+            "icon_key": "",
+            "color": "#ef4444",
+            "is_core": false,
+            "custom_svg": ""
+          }
+        ],
+        "tags_json": "[{\"name\": \"Flask\", \"icon_key\": \"flask\", \"color\": \"#06b6d4\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"FastAPI\", \"icon_key\": \"fastapi\", \"color\": \"#10b981\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"SQLAlchemy\", \"icon_key\": \"sqlalchemy\", \"color\": \"#f59e0b\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"REST APIs\", \"icon_key\": \"\", \"color\": \"#22c55e\", \"is_core\": false, \"custom_svg\": \"\"}, {\"name\": \"Jinja2\", \"icon_key\": \"\", \"color\": \"#ef4444\", \"is_core\": false, \"custom_svg\": \"\"}]",
+        "sort_order": 2,
+        "is_active": true
+      },
+      {
+        "id": 3,
+        "name": "Database",
+        "subtitle": "Relational storage",
+        "icon_key": "database",
+        "accent_color": "#0ea5e9",
+        "is_wide": false,
+        "is_primary": false,
+        "used_in_text": "Used in → CampusSync ERP tables & relational schemas",
+        "tags": [
+          {
+            "name": "MySQL",
+            "icon_key": "mysql",
+            "color": "#0ea5e9",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "SQL Queries",
+            "icon_key": "",
+            "color": "#38bdf8",
+            "is_core": false,
+            "custom_svg": ""
+          },
+          {
+            "name": "Schema Design",
+            "icon_key": "",
+            "color": "#a78bfa",
+            "is_core": false,
+            "custom_svg": ""
+          }
+        ],
+        "tags_json": "[{\"name\": \"MySQL\", \"icon_key\": \"mysql\", \"color\": \"#0ea5e9\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"SQL Queries\", \"icon_key\": \"\", \"color\": \"#38bdf8\", \"is_core\": false, \"custom_svg\": \"\"}, {\"name\": \"Schema Design\", \"icon_key\": \"\", \"color\": \"#a78bfa\", \"is_core\": false, \"custom_svg\": \"\"}]",
+        "sort_order": 3,
+        "is_active": true
+      },
+      {
+        "id": 4,
+        "name": "Frontend",
+        "subtitle": "Web UI",
+        "icon_key": "layout",
+        "accent_color": "#e44d26",
+        "is_wide": false,
+        "is_primary": false,
+        "used_in_text": "Used in → Portfolio UI & PizzaHouse ordering storefront",
+        "tags": [
+          {
+            "name": "HTML5",
+            "icon_key": "html5",
+            "color": "#e44d26",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "CSS3",
+            "icon_key": "css3",
+            "color": "#2965f1",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "JavaScript",
+            "icon_key": "javascript",
+            "color": "#eab308",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "Fetch API",
+            "icon_key": "",
+            "color": "#38bdf8",
+            "is_core": false,
+            "custom_svg": ""
+          },
+          {
+            "name": "Responsive UI",
+            "icon_key": "",
+            "color": "#22c55e",
+            "is_core": false,
+            "custom_svg": ""
+          }
+        ],
+        "tags_json": "[{\"name\": \"HTML5\", \"icon_key\": \"html5\", \"color\": \"#e44d26\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"CSS3\", \"icon_key\": \"css3\", \"color\": \"#2965f1\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"JavaScript\", \"icon_key\": \"javascript\", \"color\": \"#eab308\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"Fetch API\", \"icon_key\": \"\", \"color\": \"#38bdf8\", \"is_core\": false, \"custom_svg\": \"\"}, {\"name\": \"Responsive UI\", \"icon_key\": \"\", \"color\": \"#22c55e\", \"is_core\": false, \"custom_svg\": \"\"}]",
+        "sort_order": 4,
+        "is_active": true
+      },
+      {
+        "id": 5,
+        "name": "Tools",
+        "subtitle": "Workflow",
+        "icon_key": "git",
+        "accent_color": "#f05032",
+        "is_wide": false,
+        "is_primary": false,
+        "used_in_text": "Deployed → Live full-stack apps hosted on Railway",
+        "tags": [
+          {
+            "name": "Git",
+            "icon_key": "git",
+            "color": "#f05032",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "GitHub",
+            "icon_key": "github",
+            "color": "#64748b",
+            "is_core": true,
+            "custom_svg": ""
+          },
+          {
+            "name": "VS Code",
+            "icon_key": "",
+            "color": "#007acc",
+            "is_core": false,
+            "custom_svg": ""
+          },
+          {
+            "name": "Railway",
+            "icon_key": "",
+            "color": "#a855f7",
+            "is_core": false,
+            "custom_svg": ""
+          }
+        ],
+        "tags_json": "[{\"name\": \"Git\", \"icon_key\": \"git\", \"color\": \"#f05032\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"GitHub\", \"icon_key\": \"github\", \"color\": \"#64748b\", \"is_core\": true, \"custom_svg\": \"\"}, {\"name\": \"VS Code\", \"icon_key\": \"\", \"color\": \"#007acc\", \"is_core\": false, \"custom_svg\": \"\"}, {\"name\": \"Railway\", \"icon_key\": \"\", \"color\": \"#a855f7\", \"is_core\": false, \"custom_svg\": \"\"}]",
+        "sort_order": 5,
+        "is_active": true
+      }
+    ],
+    "experiences": [
+      {
+        "id": 1,
+        "period": "Jun 2024 – Apr 2027 (Expected) · CGPA 7.43",
+        "title": "Bachelor of Computer Applications (BCA)",
+        "organization": "Smt. B.K. Mehta I.T. Centre (BCA College), Palanpur · HNGU",
+        "bullets_text": "Field of study: Computer Science\nPython programming, OOP, and MySQL databases\nWeb development and software engineering concepts",
+        "bullets": [
+          "Field of study: Computer Science",
+          "Python programming, OOP, and MySQL databases",
+          "Web development and software engineering concepts"
+        ],
+        "swipe_style": "top",
+        "sort_order": 1,
+        "is_active": true
+      },
+      {
+        "id": 2,
+        "period": "21 Nov 2026 – Present · BCA Sem VI Project",
+        "title": "Full Stack Web Development Intern",
+        "organization": "Telent AI · Ahmedabad, Gujarat",
+        "bullets_text": "Building EDUSPEARE (Multi-Tenant Coaching & Education Web Platform)\nPython (FastAPI, Uvicorn, SQLAlchemy ORM) & Microsoft SQL Server\nHTML5, CSS3, JavaScript (Bilingual UI), BCrypt & JWT Authentication",
+        "bullets": [
+          "Building EDUSPEARE (Multi-Tenant Coaching & Education Web Platform)",
+          "Python (FastAPI, Uvicorn, SQLAlchemy ORM) & Microsoft SQL Server",
+          "HTML5, CSS3, JavaScript (Bilingual UI), BCrypt & JWT Authentication"
+        ],
+        "swipe_style": "right",
+        "sort_order": 2,
+        "is_active": true
+      }
+    ]
+  },
+  "projects": {
+    "projects": [
+      {
+        "id": 5,
+        "slug": "eduspeare",
+        "category_label": "Telent AI Internship",
+        "filter_cats": "backend web",
+        "status_text": "In Development",
+        "status_color": "#f59e0b",
+        "accent_color": "#10b981",
+        "title": "EDUSPEARE – Coaching Platform",
+        "description": "Multi-tenant coaching & education web platform for managing courses, students, batch schedules, and bilingual online learning with JWT & BCrypt auth.",
+        "summary": "Multi-tenant coaching & education platform developed during Full Stack Web Development internship at Telent AI.",
+        "points_text": "RESTful backend built using FastAPI, Uvicorn, and SQLAlchemy ORM.\nRelational storage backed by Microsoft SQL Server.\nBCrypt password hashing & JWT authentication with bilingual UI support.",
+        "points": [
+          "RESTful backend built using FastAPI, Uvicorn, and SQLAlchemy ORM.",
+          "Relational storage backed by Microsoft SQL Server.",
+          "BCrypt password hashing & JWT authentication with bilingual UI support."
+        ],
+        "image_url": "media/Screenshot-2026-12-15-080333.png",
+        "cover_code_tag": "FastAPI · JWT",
+        "cover_monogram": "⚡",
+        "tags_csv": "Python, FastAPI, SQLAlchemy, MS SQL Server, JWT",
+        "tags": [
+          "Python",
+          "FastAPI",
+          "SQLAlchemy",
+          "MS SQL Server",
+          "JWT"
+        ],
+        "live_url": "",
+        "github_url": "https://github.com/akashraval3709-prog",
+        "live_label": "Live Demo ↗",
+        "github_label": "GitHub ↗",
+        "is_flagship": true,
+        "sort_order": 5,
+        "is_active": true
+      },
+      {
+        "id": 6,
+        "slug": "attendtrack",
+        "category_label": "Full Stack PWA · Mobile APK",
+        "filter_cats": "backend web",
+        "status_text": "Live",
+        "status_color": "#22c55e",
+        "accent_color": "#10b981",
+        "title": "AttendTrack – Attendance & Task Tracker",
+        "description": "Full-stack student attendance & daily task tracker built with FastAPI, TiDB MySQL, and React 19 + TypeScript PWA, featuring target percentage alerts, PDF report exports, and Android APK support.",
+        "summary": "JWT-authenticated accounts with customizable attendance target percentage alerts (default 75%).\nDaily lecture & fixed-task logging with holiday marking and per-subject attendance analytics.\nPDF report export powered by jsPDF alongside live interactive Stats and Reports views.\nFastAPI + SQLAlchemy backend connected to TiDB Cloud MySQL, plus installable PWA & Android APK build.",
+        "points_text": "FastAPI · React · PWA",
+        "points": [
+          "FastAPI · React · PWA"
+        ],
+        "image_url": "media/Screenshot-2026-12-15-080114.png",
+        "cover_code_tag": "",
+        "cover_monogram": "AR",
+        "tags_csv": "Python, FastAPI, React, TypeScript, Tailwind CSS, MySQL, JWT, PWA",
+        "tags": [
+          "Python",
+          "FastAPI",
+          "React",
+          "TypeScript",
+          "Tailwind CSS",
+          "MySQL",
+          "JWT",
+          "PWA"
+        ],
+        "live_url": "https://attendtrack-web.pages.dev/",
+        "github_url": "https://github.com/akashraval3709-prog/attendtrack-web",
+        "live_label": "Live Demo ↗",
+        "github_label": "GitHub ↗",
+        "is_flagship": false,
+        "sort_order": 1,
+        "is_active": true
+      },
+      {
+        "id": 1,
+        "slug": "campussync",
+        "category_label": "Main Project · Collaborative 2-Person Team",
+        "filter_cats": "backend web",
+        "status_text": "Live on Railway",
+        "status_color": "#22c55e",
+        "accent_color": "#0ea5e9",
+        "title": "CampusSync – College ERP System",
+        "description": "A College ERP Management System with separate student, faculty, and admin portals—covering QR-based attendance, internal marks entry, campus notices, and OTP-verified access to old-student results. Both team members contributed across frontend and backend. Companion React Native / Expo mobile app is currently in progress.",
+        "summary": "Complete academic ERP built with Python (Flask) and MySQL, hosted live on Railway with separate portals.",
+        "points_text": "Student, Faculty & Admin role portals with session-secured access.\nQR-based student attendance, internal marks entry & campus notices.\nOTP-verified lookup for old-student results.\nCompanion React Native / Expo mobile app currently in active progress.",
+        "points": [
+          "Student, Faculty & Admin role portals with session-secured access.",
+          "QR-based student attendance, internal marks entry & campus notices.",
+          "OTP-verified lookup for old-student results.",
+          "Companion React Native / Expo mobile app currently in active progress."
+        ],
+        "image_url": "images/CampusSync.svg",
+        "cover_code_tag": "Flask · MySQL",
+        "cover_monogram": "CS",
+        "tags_csv": "Python, Flask, MySQL, HTML5, CSS3, JavaScript, Railway",
+        "tags": [
+          "Python",
+          "Flask",
+          "MySQL",
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "Railway"
+        ],
+        "live_url": "https://campus-sync.up.railway.app/",
+        "github_url": "https://github.com/akashraval3709-prog/CampusSync",
+        "live_label": "Live Demo ↗",
+        "github_label": "GitHub ↗",
+        "is_flagship": false,
+        "sort_order": 2,
+        "is_active": true
+      },
+      {
+        "id": 2,
+        "slug": "portfolio",
+        "category_label": "Web Architecture",
+        "filter_cats": "web",
+        "status_text": "Live",
+        "status_color": "#22c55e",
+        "accent_color": "#c84b3c",
+        "title": "Personal Portfolio",
+        "description": "Multi-page portfolio powered by FastAPI Admin + TiDB + Cloudflare Pages, featuring 4 refined themes and ATS resume tabs.",
+        "summary": "Editorial multi-page portfolio with 4 theme presets, ATS resume switcher, and FastAPI + TiDB Admin Panel.",
+        "points_text": "Abyssal Teal & Ember default theme alongside Warm Editorial, Emerald Cyber & Urban Stone.\nResponsive zero-clipping layout verified across phone, tablet, laptop & desktop.\nStructured to hydrate live sections & uploads from FastAPI + TiDB Admin Panel automatically.",
+        "points": [
+          "Abyssal Teal & Ember default theme alongside Warm Editorial, Emerald Cyber & Urban Stone.",
+          "Responsive zero-clipping layout verified across phone, tablet, laptop & desktop.",
+          "Structured to hydrate live sections & uploads from FastAPI + TiDB Admin Panel automatically."
+        ],
+        "image_url": "images/portfolio-preview.jpg",
+        "cover_code_tag": "FastAPI · TiDB",
+        "cover_monogram": "AR",
+        "tags_csv": "HTML5, CSS3, JavaScript, FastAPI",
+        "tags": [
+          "HTML5",
+          "CSS3",
+          "JavaScript",
+          "FastAPI"
+        ],
+        "live_url": "https://akash-portfolio-cok.pages.dev/",
+        "github_url": "https://github.com/akashraval3709-prog/akash-portfolio",
+        "live_label": "Live Demo ↗",
+        "github_label": "GitHub Code ↗",
+        "is_flagship": false,
+        "sort_order": 2,
+        "is_active": true
+      },
+      {
+        "id": 3,
+        "slug": "pizzahouse",
+        "category_label": "Responsive UI",
+        "filter_cats": "web",
+        "status_text": "Live",
+        "status_color": "#22c55e",
+        "accent_color": "#f97316",
+        "title": "Pizza House",
+        "description": "A modern, responsive pizza restaurant landing page built with HTML and CSS, featuring an attractive food-themed layout.",
+        "summary": "Modern responsive restaurant landing page focusing on typography, clear CTAs, and food visuals.",
+        "points_text": "Semantic HTML5 structure with responsive CSS Grid and Flexbox.\nClean menu and showcase layout across mobile and desktop screens.",
+        "points": [
+          "Semantic HTML5 structure with responsive CSS Grid and Flexbox.",
+          "Clean menu and showcase layout across mobile and desktop screens."
+        ],
+        "image_url": "images/PizzaHouse.png",
+        "cover_code_tag": "HTML5 · CSS3",
+        "cover_monogram": "PH",
+        "tags_csv": "HTML5, CSS3, Responsive UI",
+        "tags": [
+          "HTML5",
+          "CSS3",
+          "Responsive UI"
+        ],
+        "live_url": "https://akashraval3709-prog.github.io/pizza-house/",
+        "github_url": "https://github.com/akashraval3709-prog/pizza-house",
+        "live_label": "Live Demo ↗",
+        "github_label": "GitHub ↗",
+        "is_flagship": false,
+        "sort_order": 3,
+        "is_active": true
+      },
+      {
+        "id": 4,
+        "slug": "csharp",
+        "category_label": "Desktop & OOP",
+        "filter_cats": "desktop",
+        "status_text": "Open Source",
+        "status_color": "#38bdf8",
+        "accent_color": "#9b4f96",
+        "title": "CSharp-DotNet-GUI-Journey",
+        "description": "C# .NET GUI programming journey: Windows Forms, OOP, UI controls, events, database connectivity, and mini desktop apps.",
+        "summary": "Collection of desktop applications built with C#, .NET Windows Forms, and database connectivity.",
+        "points_text": "Windows Forms UI controls, event-driven programming, and OOP patterns.\nDatabase connectivity CRUD modules and mini desktop utilities.",
+        "points": [
+          "Windows Forms UI controls, event-driven programming, and OOP patterns.",
+          "Database connectivity CRUD modules and mini desktop utilities."
+        ],
+        "image_url": "",
+        "cover_code_tag": "C# · WinForms",
+        "cover_monogram": "C#",
+        "tags_csv": "C#, .NET, Windows Forms, OOP",
+        "tags": [
+          "C#",
+          ".NET",
+          "Windows Forms",
+          "OOP"
+        ],
+        "live_url": "",
+        "github_url": "https://github.com/akashraval3709-prog/CSharp-DotNet-GUI-Journey",
+        "live_label": "",
+        "github_label": "GitHub ↗",
+        "is_flagship": false,
+        "sort_order": 4,
+        "is_active": true
+      }
+    ],
+    "github_repos": [
+      {
+        "id": 1,
+        "name": "Python-to-Cyber-Journey",
+        "description": "Public learning repository (174 commits) organised into Python fundamentals, OOP, decorators, SQL, and web projects.",
+        "language_label": "● Python / SQL",
+        "repo_url": "https://github.com/akashraval3709-prog/Python-to-Cyber-Journey",
+        "sort_order": 1,
+        "is_active": true
+      },
+      {
+        "id": 2,
+        "name": "Python-Practice",
+        "description": "Python practice programs, problem-solving exercises, and mini projects.",
+        "language_label": "● Python",
+        "repo_url": "https://github.com/akashraval3709-prog/Python-Practice",
+        "sort_order": 2,
+        "is_active": true
+      },
+      {
+        "id": 3,
+        "name": "Javascript-Practice",
+        "description": "JavaScript programs, logic building exercises, and interactive mini-projects.",
+        "language_label": "● JavaScript",
+        "repo_url": "https://github.com/akashraval3709-prog/Javascript-Practice",
+        "sort_order": 3,
+        "is_active": true
+      }
+    ]
+  },
+  "certificates": {
+    "certificates": [
+      {
+        "id": 1,
+        "eyebrow": "Certificate of Participation",
+        "title": "2-Day Ethical Hacking Workshop",
+        "issuer": "Dept. of Computer & Information Technology, HNGU",
+        "date_text": "March 13–14, 2026",
+        "location_text": "Patan, Gujarat",
+        "format_text": "Two-day, hands-on workshop",
+        "image_url": "media/ethical-hacking-workshop-certificate.jpg",
+        "tags_csv": "Ethical Hacking, Network Defense, Security Auditing, Secure Coding",
+        "tags": [
+          "Ethical Hacking",
+          "Network Defense",
+          "Security Auditing",
+          "Secure Coding"
+        ],
+        "credential_url": "https://linkedin.com/in/akash-raval-a04809398/",
+        "credential_label": "View on LinkedIn ↗",
+        "sort_order": 1,
+        "is_active": true
+      },
+      {
+        "id": 30001,
+        "eyebrow": "Certificate of Participation",
+        "title": "Generative AI Workshop",
+        "issuer": "Creart Solutions Pvt. Ltd. & BKDKM College of Professional Studies, Palanpur",
+        "date_text": "August 8, 2026",
+        "location_text": "Palanpur, Gujarat",
+        "format_text": "1-Day Workshop",
+        "image_url": "media/generative-ai-workshop-certificate.jpg",
+        "tags_csv": "Generative AI, Prompt Engineering, AI Tools",
+        "tags": [
+          "Generative AI",
+          "Prompt Engineering",
+          "AI Tools"
+        ],
+        "credential_url": "https://lnkd.in/p/dmV-RPKr",
+        "credential_label": "View on LinkedIn ↗",
+        "sort_order": 2,
+        "is_active": true
+      }
+    ]
+  },
+  "resumes": {
+    "resumes": [
+      {
+        "id": 1,
+        "tab_key": "py",
+        "tab_label": "Python Developer",
+        "full_name": "AKASH RAVAL",
+        "role_headline": "Python Developer / Backend Developer Intern Candidate",
+        "contact_line": "Deesa, Banaskantha, Gujarat, India | +91 93289 76260 | akashraval3709@gmail.com",
+        "github_url": "https://github.com/akashraval3709-prog",
+        "linkedin_url": "https://linkedin.com/in/akash-raval-a04809398/",
+        "summary_text": "BCA Semester 6 student with a practical interest in software development and Python backend development. Co-developed CampusSync, a College ERP web application, in a two-person team using Python, Flask and MySQL, and have built REST APIs with Flask. Working knowledge of OOP, SQL and Git/GitHub. Eager to learn and contribute to real-world development projects as an intern.",
+        "skills_text": "Programming: Python, SQL, JavaScript · Backend: Flask, FastAPI, REST API development · Database: MySQL · Tools & Deployment: Git, GitHub, Railway, VS Code\nBasic Knowledge: OOP, Jinja2, session handling, authentication fundamentals, exception handling, file handling, JSON, HTTP, HTML, CSS",
+        "skills_lines": [
+          "Programming: Python, SQL, JavaScript · Backend: Flask, FastAPI, REST API development · Database: MySQL · Tools & Deployment: Git, GitHub, Railway, VS Code",
+          "Basic Knowledge: OOP, Jinja2, session handling, authentication fundamentals, exception handling, file handling, JSON, HTTP, HTML, CSS"
+        ],
+        "education_title": "Bachelor of Computer Applications (BCA) – Semester 6 (Pursuing) | Expected Graduation: 2027",
+        "education_org": "Smt. B. K. Mehta IT Centre, Palanpur | Hemchandracharya North Gujarat University (HNGU) | CGPA: 7.43",
+        "projects_json": "[{\"heading\": \"CampusSync \\u2013 College ERP Management System (Team Project, 2 Members) | Python, Flask, MySQL\", \"bullets\": [\"Collaborated with one teammate to plan, design and develop a College ERP management system using Python, Flask and MySQL; deployed on Railway.\", \"Both team members worked on frontend and backend development, jointly handling requirement analysis, solution design, problem-solving and implementation.\", \"Provides separate student, faculty and admin portals (QR-based attendance, internal marks entry, campus notices, and OTP-verified access to old-student results).\", \"Companion React Native / Expo (TypeScript) mobile app is currently in progress and not yet completed.\"]}, {\"heading\": \"Python-to-Cyber-Journey \\u2013 Python Learning Repository | Python, SQL, Automation\", \"bullets\": [\"Maintain a public learning repository with 174 commits, organised into Python fundamentals (OOP, decorators, SQL), OS/subprocess automation, web development and database projects.\"]}]",
+        "projects": [
+          {
+            "heading": "CampusSync – College ERP Management System (Team Project, 2 Members) | Python, Flask, MySQL",
+            "bullets": [
+              "Collaborated with one teammate to plan, design and develop a College ERP management system using Python, Flask and MySQL; deployed on Railway.",
+              "Both team members worked on frontend and backend development, jointly handling requirement analysis, solution design, problem-solving and implementation.",
+              "Provides separate student, faculty and admin portals (QR-based attendance, internal marks entry, campus notices, and OTP-verified access to old-student results).",
+              "Companion React Native / Expo (TypeScript) mobile app is currently in progress and not yet completed."
+            ]
+          },
+          {
+            "heading": "Python-to-Cyber-Journey – Python Learning Repository | Python, SQL, Automation",
+            "bullets": [
+              "Maintain a public learning repository with 174 commits, organised into Python fundamentals (OOP, decorators, SQL), OS/subprocess automation, web development and database projects."
+            ]
+          }
+        ],
+        "certifications_text": "Certificate of Participation – 2-Day Hands-on Ethical Hacking Workshop, organised by the Dept. of Computer & IT, HNGU.",
+        "certifications": [
+          "Certificate of Participation – 2-Day Hands-on Ethical Hacking Workshop, organised by the Dept. of Computer & IT, HNGU."
+        ],
+        "pdf_url": "assets/Akash_Raval_Python_Developer_Resume.pdf",
+        "sort_order": 1,
+        "is_active": true
+      },
+      {
+        "id": 2,
+        "tab_key": "web",
+        "tab_label": "Web Developer",
+        "full_name": "AKASH RAVAL",
+        "role_headline": "Web Developer / Full Stack Web Developer Intern Candidate",
+        "contact_line": "Deesa, Banaskantha, Gujarat, India | +91 93289 76260 | akashraval3709@gmail.com",
+        "github_url": "https://github.com/akashraval3709-prog",
+        "linkedin_url": "https://linkedin.com/in/akash-raval-a04809398/",
+        "summary_text": "BCA Semester 6 student with a practical interest in web and full stack development. Worked with a teammate on both the frontend and backend of CampusSync, a College ERP built with Python, Flask and MySQL, and have built responsive pages with HTML, CSS and JavaScript. Working knowledge of Flask REST APIs and Git/GitHub.",
+        "skills_text": "Frontend: HTML, CSS, JavaScript, responsive layouts · Backend: Python, Flask, FastAPI, REST APIs · Database: MySQL, SQL · Tools: Git, GitHub, Railway, VS Code",
+        "skills_lines": [
+          "Frontend: HTML, CSS, JavaScript, responsive layouts · Backend: Python, Flask, FastAPI, REST APIs · Database: MySQL, SQL · Tools: Git, GitHub, Railway, VS Code"
+        ],
+        "education_title": "Bachelor of Computer Applications (BCA) – Semester 6 (Pursuing) | Expected Graduation: 2027",
+        "education_org": "Smt. B. K. Mehta IT Centre, Palanpur | Hemchandracharya North Gujarat University (HNGU) | CGPA: 7.43",
+        "projects_json": "[{\"heading\": \"CampusSync \\u2013 College ERP Management System (Team Project, 2 Members) | Python, Flask, MySQL\", \"bullets\": [\"Contributed to the web interface and server-side logic of the portals using HTML, CSS and JavaScript on the frontend and Flask with MySQL on the backend.\", \"Companion React Native / Expo (TypeScript) mobile app is currently in progress.\"]}, {\"heading\": \"Personal Portfolio Website & Pizza House | HTML, CSS, JavaScript\", \"bullets\": [\"Responsive multi-page portfolio and restaurant landing page interfaces.\"]}]",
+        "projects": [
+          {
+            "heading": "CampusSync – College ERP Management System (Team Project, 2 Members) | Python, Flask, MySQL",
+            "bullets": [
+              "Contributed to the web interface and server-side logic of the portals using HTML, CSS and JavaScript on the frontend and Flask with MySQL on the backend.",
+              "Companion React Native / Expo (TypeScript) mobile app is currently in progress."
+            ]
+          },
+          {
+            "heading": "Personal Portfolio Website & Pizza House | HTML, CSS, JavaScript",
+            "bullets": [
+              "Responsive multi-page portfolio and restaurant landing page interfaces."
+            ]
+          }
+        ],
+        "certifications_text": "Certificate of Participation – 2-Day Hands-on Ethical Hacking Workshop, Dept. of Computer & IT, HNGU.",
+        "certifications": [
+          "Certificate of Participation – 2-Day Hands-on Ethical Hacking Workshop, Dept. of Computer & IT, HNGU."
+        ],
+        "pdf_url": "assets/Akash_Raval_Web_Developer_Resume.pdf",
+        "sort_order": 2,
+        "is_active": true
+      }
+    ]
+  }
+}
