@@ -958,41 +958,134 @@
     }
   }
 
+  function retryPendingMediaImages() {
+    if (!HOME_API_BASE) return;
+    const prefix = `${HOME_API_BASE}/api/media/`;
+    $$('img').forEach((img) => {
+      const targetUrl = img.dataset.apiMedia || (img.src && img.src.startsWith(prefix) ? img.src : '');
+      if (!targetUrl) return;
+      if (!img.complete || img.naturalWidth === 0) {
+        img.closest('.cert-preview')?.classList.remove('img-err');
+        fetchAndCacheMedia(targetUrl, img);
+      }
+    });
+  }
+
+  async function fetchAndCacheMedia(url, imgEl) {
+    if (!url || typeof fetch !== 'function') return;
+    try {
+      const cache = 'caches' in window ? await caches.open('ar-media-v1') : null;
+      if (cache) {
+        const hit = await cache.match(url);
+        if (hit && imgEl && !imgEl.dataset.swrApplied) {
+          const blob = await hit.blob();
+          if (blob.size > 0) {
+            imgEl.dataset.swrApplied = '1';
+            imgEl.closest('.cert-preview')?.classList.remove('img-err');
+            imgEl.src = URL.createObjectURL(blob);
+          }
+        }
+      }
+      const res = await fetch(url, { mode: 'cors', cache: 'no-cache' });
+      const ct = (res.headers.get('content-type') || '').toLowerCase();
+      if (!res.ok || !ct.startsWith('image/')) return;
+      const clone = res.clone();
+      if (cache) await cache.put(url, clone);
+      if (imgEl && (!imgEl.complete || imgEl.naturalWidth === 0 || !imgEl.dataset.swrLive)) {
+        const blob = await res.blob();
+        if (blob.size > 0) {
+          imgEl.dataset.swrLive = '1';
+          imgEl.closest('.cert-preview')?.classList.remove('img-err');
+          imgEl.src = URL.createObjectURL(blob);
+        }
+      }
+    } catch (e) {}
+  }
+
+  function hydrateMediaCacheInDom() {
+    if (!HOME_API_BASE) return;
+    const prefix = `${HOME_API_BASE}/api/media/`;
+    $$('img').forEach((img) => {
+      const rawSrc = img.getAttribute('src') || '';
+      if (rawSrc.startsWith(prefix)) {
+        img.dataset.apiMedia = rawSrc;
+        fetchAndCacheMedia(rawSrc, img);
+      }
+    });
+  }
+
+  function hydrateWithCache(cacheKey, endpoint, applyFn, isValidFn) {
+    const storageKey = 'ar-swr:' + cacheKey;
+    let lastJson = '';
+
+    try {
+      const raw = localStorage.getItem(storageKey);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        const cachedData = parsed && parsed.data !== undefined ? parsed.data : null;
+        if (cachedData && (!isValidFn || isValidFn(cachedData))) {
+          lastJson = JSON.stringify(cachedData);
+          applyFn(cachedData);
+          hydrateMediaCacheInDom();
+        }
+      }
+    } catch (e) {}
+
+    if (typeof fetch !== 'function') return;
+
+    const url = `${HOME_API_BASE}${endpoint}`;
+    const delays = [0, 4500, 10000, 18000];
+    let attempt = 0;
+
+    function pullFresh() {
+      fetch(url, { cache: 'no-store' })
+        .then((res) => {
+          const ct = (res.headers.get('content-type') || '').toLowerCase();
+          if (!res.ok || !ct.includes('application/json')) throw new Error('wake-retry');
+          return res.json();
+        })
+        .then((data) => {
+          if (!data || (isValidFn && !isValidFn(data))) return;
+          const nextJson = JSON.stringify(data);
+          try {
+            localStorage.setItem(storageKey, JSON.stringify({ ts: Date.now(), data }));
+          } catch (e) {}
+          if (nextJson !== lastJson) {
+            lastJson = nextJson;
+            applyFn(data);
+            hydrateMediaCacheInDom();
+          } else {
+            retryPendingMediaImages();
+          }
+        })
+        .catch(() => {
+          attempt += 1;
+          if (attempt < delays.length) {
+            setTimeout(pullFresh, delays[attempt]);
+          }
+        });
+    }
+
+    pullFresh();
+  }
+
   if (typeof fetch === 'function') {
     if ($('#home-eyebrow')) {
-      fetch(`${HOME_API_BASE}/api/home`, { cache: 'no-store' })
-        .then((res) => (res.ok ? res.json() : null))
-        .then((data) => { if (data && data.profile) applyHomePayload(data); })
-        .catch(() => {});
+      hydrateWithCache('home', '/api/home', applyHomePayload, (d) => Boolean(d && d.profile));
     } else {
-      fetch(`${HOME_API_BASE}/api/site`, { cache: 'no-store' })
-        .then((res) => (res.ok ? res.json() : null))
-        .then((data) => { if (data && data.profile) applySharedProfile(data.profile); })
-        .catch(() => {});
+      hydrateWithCache('site', '/api/site', (d) => applySharedProfile(d.profile), (d) => Boolean(d && d.profile));
 
       if ($('.about-editorial')) {
-        fetch(`${HOME_API_BASE}/api/about`, { cache: 'no-store' })
-          .then((res) => (res.ok ? res.json() : null))
-          .then(applyAboutPayload)
-          .catch(() => {});
+        hydrateWithCache('about', '/api/about', applyAboutPayload, (d) => Boolean(d && d.profile));
       }
       if ($('#projects-grid')) {
-        fetch(`${HOME_API_BASE}/api/projects`, { cache: 'no-store' })
-          .then((res) => (res.ok ? res.json() : null))
-          .then(applyProjectsPayload)
-          .catch(() => {});
+        hydrateWithCache('projects', '/api/projects', applyProjectsPayload, (d) => Boolean(d && Array.isArray(d.projects)));
       }
       if ($('.certs-grid')) {
-        fetch(`${HOME_API_BASE}/api/certificates`, { cache: 'no-store' })
-          .then((res) => (res.ok ? res.json() : null))
-          .then(applyCertificatesPayload)
-          .catch(() => {});
+        hydrateWithCache('certificates', '/api/certificates', applyCertificatesPayload, (d) => Boolean(d && Array.isArray(d.certificates)));
       }
       if ($('#resume-papers-wrap')) {
-        fetch(`${HOME_API_BASE}/api/resumes`, { cache: 'no-store' })
-          .then((res) => (res.ok ? res.json() : null))
-          .then(applyResumesPayload)
-          .catch(() => {});
+        hydrateWithCache('resumes', '/api/resumes', applyResumesPayload, (d) => Boolean(d && Array.isArray(d.resumes)));
       }
     }
   }
