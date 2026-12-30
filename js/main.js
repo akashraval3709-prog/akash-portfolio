@@ -342,10 +342,10 @@
     });
   }
 
-  // 7. Resume Tabs (resume.html)
+  // 7. Resume Tabs (resume)
   const PDF_MAP = {
-    py: 'assets/Akash_Raval_Python_Developer_Resume.pdf',
-    web: 'assets/Akash_Raval_Web_Developer_Resume.pdf'
+    py: '/assets/Akash_Raval_Python_Developer_Resume.pdf',
+    web: '/assets/Akash_Raval_Web_Developer_Resume.pdf'
   };
 
   function activateResumeTab(tab) {
@@ -483,11 +483,35 @@
 
   const HOME_API_BASE = getApiBase();
 
+  function cleanHref(href) {
+    const raw = String(href || '').trim();
+    if (!raw || raw.startsWith('#') || /^(https?:|mailto:|tel:)/i.test(raw)) return raw;
+    return raw
+      .replace(/^\/?index\.html(?=$|#)/i, '/')
+      .replace(/^\/?(about|projects|certificates|resume|contact)\.html(?=$|#)/i, '/$1');
+  }
+
   function resolveMediaUrl(url) {
     if (!url) return '';
     if (/^https?:\/\//i.test(url) || url.startsWith('data:')) return url;
     if (url.startsWith('/api/') && HOME_API_BASE) return `${HOME_API_BASE}${url}`;
-    return url;
+    return url.startsWith('/') ? url : '/' + url;
+  }
+
+  function setImgSrcSafe(img, rawUrl) {
+    if (!img || !rawUrl) return;
+    const resolved = resolveMediaUrl(rawUrl);
+    const pic = img.parentElement && img.parentElement.tagName === 'PICTURE' ? img.parentElement : null;
+    if (pic) {
+      const source = pic.querySelector('source[type="image/webp"]');
+      if (source) {
+        const currentFallback = img.getAttribute('src') || '';
+        if (resolved !== currentFallback) {
+          source.removeAttribute('srcset');
+        }
+      }
+    }
+    img.src = resolved;
   }
 
   function applySharedProfile(p) {
@@ -521,7 +545,7 @@
     const dLi = $('.uiv-ftip-wrap.is-linkedin .uiv-ftip-icon');
     if (dLi && p.linkedin_url) dLi.href = p.linkedin_url;
     const dLiImg = $('.uiv-ftip-wrap.is-linkedin .uiv-ftip-avatar img');
-    if (dLiImg && p.linkedin_avatar) dLiImg.src = resolveMediaUrl(p.linkedin_avatar);
+    if (dLiImg && p.linkedin_avatar) setImgSrcSafe(dLiImg, p.linkedin_avatar);
     const dLiName = $('.uiv-ftip-wrap.is-linkedin .uiv-ftip-name');
     if (dLiName && p.linkedin_name) dLiName.textContent = p.linkedin_name;
     const dLiHead = $('.uiv-ftip-wrap.is-linkedin .uiv-ftip-handle');
@@ -576,7 +600,7 @@
     const ab = data.profile;
     if (ab) {
       const abImg = $('.about-editorial .portrait-frame img');
-      if (abImg && ab.portrait_image) abImg.src = resolveMediaUrl(ab.portrait_image);
+      if (abImg && ab.portrait_image) setImgSrcSafe(abImg, ab.portrait_image);
       const capName = $('.about-editorial .portrait-cap-row strong');
       if (capName) capName.textContent = ab.card_name;
       const capBadge = $('.about-editorial .portrait-cap-row span');
@@ -593,7 +617,7 @@
     if (pillarsRow && Array.isArray(data.pillars) && data.pillars.length) {
       pillarsRow.innerHTML = data.pillars
         .map((p) => `
-          <a class="uiv-corner-card" href="${escHtml(p.href || '#skills')}">
+          <a class="uiv-corner-card" href="${escHtml(cleanHref(p.href || '#skills'))}">
             <span class="uiv-corner-kicker">${escHtml(p.kicker)}</span>
             <h3>${escHtml(p.title)}</h3>
             <p class="uiv-corner-desc">${escHtml(p.description)}</p>
@@ -853,7 +877,7 @@
       const bio = $('#home-bio');
       if (bio) bio.innerHTML = renderRichBio(p.hero_bio);
       const img = $('#home-portrait-img');
-      if (img && p.portrait_image) img.src = resolveMediaUrl(p.portrait_image);
+      if (img && p.portrait_image) setImgSrcSafe(img, p.portrait_image);
       const cn = $('#home-card-name');
       if (cn) cn.textContent = p.card_name;
       const cl = $('#home-card-loc');
@@ -916,7 +940,7 @@
     if (dirGrid && Array.isArray(data.directory_cards) && data.directory_cards.length) {
       dirGrid.innerHTML = data.directory_cards
         .map(
-          (d) => `<a href="${escHtml(d.href)}" class="uiv-tactile-card reveal in">
+          (d) => `<a href="${escHtml(cleanHref(d.href))}" class="uiv-tactile-card reveal in">
             <div class="uiv-tactile-overlay"></div>
             <div class="uiv-tactile-inner">
               <div>
@@ -1018,7 +1042,7 @@
   function getPublishedSnapshot() {
     if (snapshotPromise) return snapshotPromise;
     if (typeof fetch !== 'function') return Promise.resolve(null);
-    snapshotPromise = fetch('data/portfolio.json', { cache: 'no-cache' })
+    snapshotPromise = fetch('/data/portfolio.json', { cache: 'no-cache' })
       .then((res) => {
         const ct = (res.headers.get('content-type') || '').toLowerCase();
         if (!res.ok || (!ct.includes('application/json') && !ct.includes('text/plain'))) return null;
