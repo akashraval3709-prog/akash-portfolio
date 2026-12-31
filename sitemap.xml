@@ -1,27 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://akash-portfolio-cok.pages.dev/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://akash-portfolio-cok.pages.dev/images/Akash-studio.jpg</image:loc>
+      <image:title>Akash Raval — Python &amp; Full-Stack Web Developer</image:title>
+      <image:caption>Studio portrait of Python and Full-Stack Web Developer Akash Raval in a navy shirt</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://akash-portfolio-cok.pages.dev/images/og-akash-raval.jpg</image:loc>
+      <image:title>Akash Raval Portfolio Preview</image:title>
+      <image:caption>Akash Raval — Python &amp; Full-Stack Web Developer from Deesa, Gujarat, India</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://akash-portfolio-cok.pages.dev/about</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://akash-portfolio-cok.pages.dev/images/Akash.jpg</image:loc>
+      <image:title>Akash Raval — BCA Student at HNGU &amp; Python Developer</image:title>
+      <image:caption>Outdoor portrait of Python and Full-Stack Web Developer Akash Raval</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://akash-portfolio-cok.pages.dev/projects</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://akash-portfolio-cok.pages.dev/media/Screenshot-2026-12-15-080114.png</image:loc>
+      <image:title>AttendTrack — Attendance &amp; Task Tracker by Akash Raval</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://akash-portfolio-cok.pages.dev/media/Screenshot-2026-12-15-080333.png</image:loc>
+      <image:title>EDUSPEARE — Coaching Platform by Akash Raval</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://akash-portfolio-cok.pages.dev/certificates</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://akash-portfolio-cok.pages.dev/media/ethical-hacking-workshop-certificate.jpg</image:loc>
+      <image:title>2-Day Ethical Hacking Workshop Certificate — Akash Raval</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://akash-portfolio-cok.pages.dev/media/generative-ai-workshop-certificate.jpg</image:loc>
+      <image:title>Generative AI Workshop Certificate — Akash Raval</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://akash-portfolio-cok.pages.dev/resume</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://akash-portfolio-cok.pages.dev/contact</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>
