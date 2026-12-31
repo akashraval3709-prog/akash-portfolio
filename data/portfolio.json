@@ -1,5 +1,5 @@
 {
-  "published_at": 1798082403914,
+  "published_at": 1798688291374,
   "home": {
     "profile": {
       "id": 1,
@@ -100,7 +100,7 @@
         "title": "BCA at HNGU",
         "description": "Smt. B.K. Mehta I.T. Centre, Palanpur (2024–2027, CGPA 7.43), collaborative project work & goals.",
         "link_text": "Read About Me →",
-        "href": "/about",
+        "href": "about.html",
         "sort_order": 1,
         "is_active": true
       },
@@ -110,7 +110,7 @@
         "title": "Skills Matrix",
         "description": "Python, Flask, MySQL, Java, C#, .NET, C, PHP, JavaScript, HTML5, CSS3, Git & GitHub.",
         "link_text": "Explore Skills →",
-        "href": "/about#skills",
+        "href": "about.html#skills",
         "sort_order": 2,
         "is_active": true
       },
@@ -120,7 +120,7 @@
         "title": "Certificates",
         "description": "2-Day Ethical Hacking Workshop — issued by Dept. of Computer & IT, HNGU (March 2026).",
         "link_text": "View Certificates →",
-        "href": "/certificates",
+        "href": "certificates.html",
         "sort_order": 3,
         "is_active": true
       },
@@ -130,7 +130,7 @@
         "title": "Resume & PDF",
         "description": "Role-tailored Python Developer & Web Developer resumes with instant PDF download & print.",
         "link_text": "Open Resume →",
-        "href": "/resume",
+        "href": "resume.html",
         "sort_order": 4,
         "is_active": true
       }
@@ -229,7 +229,7 @@
         "kicker": "Team & Internship",
         "title": "Telent AI & CampusSync",
         "description": "Building EDUSPEARE at Telent AI (Nov 2026) and collaborative CampusSync ERP.",
-        "href": "/projects",
+        "href": "projects.html",
         "sort_order": 3,
         "is_active": true
       },
