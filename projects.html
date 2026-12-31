@@ -26,23 +26,47 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="/css/style.css?v=13">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fira+Code:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fira+Code:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="stylesheet" href="/css/style.css?v=14">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
+    "@graph": [
       {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://akash-portfolio-cok.pages.dev/"
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://akash-portfolio-cok.pages.dev/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Projects",
+            "item": "https://akash-portfolio-cok.pages.dev/projects"
+          }
+        ]
       },
       {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Projects",
-        "item": "https://akash-portfolio-cok.pages.dev/projects"
+        "@type": "CollectionPage",
+        "@id": "https://akash-portfolio-cok.pages.dev/projects#collection",
+        "url": "https://akash-portfolio-cok.pages.dev/projects",
+        "name": "Projects & GitHub Repositories | Akash Raval",
+        "author": { "@id": "https://akash-portfolio-cok.pages.dev/#person" },
+        "mainEntity": {
+          "@type": "ItemList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "CampusSync – College ERP System", "url": "https://campus-sync.up.railway.app/" },
+            { "@type": "ListItem", "position": 2, "name": "AttendTrack – Attendance & Task Tracker", "url": "https://attendtrack-web.pages.dev/" },
+            { "@type": "ListItem", "position": 3, "name": "EDUSPEARE – Coaching Platform" },
+            { "@type": "ListItem", "position": 4, "name": "Personal Portfolio", "url": "https://akash-portfolio-cok.pages.dev/" },
+            { "@type": "ListItem", "position": 5, "name": "Pizza House", "url": "https://akashraval3709-prog.github.io/pizza-house/" },
+            { "@type": "ListItem", "position": 6, "name": "CSharp-DotNet-GUI-Journey", "url": "https://github.com/akashraval3709-prog/CSharp-DotNet-GUI-Journey" }
+          ]
+        }
       }
     ]
   }
@@ -137,7 +161,10 @@
         <div class="pd-grid" id="projects-grid">
           <article class="card pd-card reveal" style="--pcat:#10b981" data-cat="backend web">
             <div class="pd-media" style="background:#0f172a;">
-              <img src="/media/Screenshot-2026-12-15-080114.png" alt="AttendTrack student attendance and daily task tracker web application dashboard" width="1902" height="902" loading="lazy" decoding="async">
+              <picture>
+                <source type="image/webp" srcset="/media/Screenshot-2026-12-15-080114-680.webp 680w, /media/Screenshot-2026-12-15-080114.webp 1902w" sizes="(max-width: 900px) 344px, 540px">
+                <img src="/media/Screenshot-2026-12-15-080114.png" alt="AttendTrack student attendance and daily task tracker web application dashboard" width="1902" height="902" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="pd-meta-row">
               <span class="pd-cat">Full Stack PWA · Mobile APK</span>
@@ -165,7 +192,7 @@
           <article class="card pd-card reveal reveal-d1" style="--pcat:#c84b3c" data-cat="web">
             <div class="pd-media" style="background:#f7f2ea;">
               <picture>
-                <source type="image/webp" srcset="/images/portfolio-preview.webp">
+                <source type="image/webp" srcset="/images/portfolio-preview-640.webp 640w, /images/portfolio-preview.webp 1200w" sizes="(max-width: 900px) 344px, 540px">
                 <img src="/images/portfolio-preview.jpg" alt="Developer portfolio homepage preview with editorial card grid" width="1200" height="630" loading="lazy" decoding="async">
               </picture>
             </div>
@@ -193,7 +220,7 @@
           <article class="card pd-card reveal reveal-d2" style="--pcat:#f97316" data-cat="web">
             <div class="pd-media contain" style="background:#ffffff;">
               <picture>
-                <source type="image/webp" srcset="/images/PizzaHouse.webp">
+                <source type="image/webp" srcset="/images/PizzaHouse-640.webp 640w, /images/PizzaHouse.webp 922w" sizes="(max-width: 900px) 344px, 540px">
                 <img src="/images/PizzaHouse.png" alt="Pizza House responsive restaurant website landing page" width="922" height="444" loading="lazy" decoding="async">
               </picture>
             </div>
@@ -255,7 +282,10 @@
 
           <article class="card pd-card reveal reveal-d2" style="--pcat:#10b981" data-cat="backend web">
             <div class="pd-media" style="background:#0f172a;">
-              <img src="/media/Screenshot-2026-12-15-080333.png" alt="EDUSPEARE multi-tenant coaching platform web application screenshot" width="1917" height="911" loading="lazy" decoding="async">
+              <picture>
+                <source type="image/webp" srcset="/media/Screenshot-2026-12-15-080333-680.webp 680w, /media/Screenshot-2026-12-15-080333.webp 1917w" sizes="(max-width: 900px) 344px, 540px">
+                <img src="/media/Screenshot-2026-12-15-080333.png" alt="EDUSPEARE multi-tenant coaching platform web application screenshot" width="1917" height="911" loading="lazy" decoding="async">
+              </picture>
             </div>
             <div class="pd-meta-row">
               <span class="pd-cat">Telent AI Internship</span>
@@ -538,6 +568,6 @@
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="/js/main.js?v=6" defer></script>
+  <script src="/js/main.js?v=7" defer></script>
 </body>
 </html>

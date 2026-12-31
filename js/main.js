@@ -314,7 +314,7 @@
       const img = btn.querySelector('img');
       if (!img) return;
       lastTrigger = btn;
-      lbImg.src = img.src;
+      lbImg.src = img.currentSrc || img.src;
       lbImg.alt = img.alt;
       lightbox.classList.add('open');
       document.body.style.overflow = 'hidden';
@@ -491,11 +491,91 @@
       .replace(/^\/?(about|projects|certificates|resume|contact)\.html(?=$|#)/i, '/$1');
   }
 
+  const BUNDLED_MEDIA = new Set([
+    'Screenshot-2026-12-15-080114.png',
+    'Screenshot-2026-12-15-080333.png',
+    'ethical-hacking-workshop-certificate.jpg',
+    'generative-ai-workshop-certificate.jpg',
+    'Screenshot_2026-12-14-10-25-41-31_9aa8244a10affe985b39deef72aab14a.jpg'
+  ]);
+
+  const IMAGE_META = {
+    'images/Akash-studio.jpg': {
+      w: 896, h: 1200,
+      webpSrcset: '/images/Akash-studio-600.webp 600w, /images/Akash-studio.webp 896w',
+      sizes: '(max-width: 900px) 340px, 420px'
+    },
+    'images/Akash.jpg': { w: 432, h: 576, webpSrcset: '/images/Akash.webp' },
+    'images/CampusSync.svg': { w: 800, h: 450 },
+    'images/portfolio-preview.jpg': {
+      w: 1200, h: 630,
+      webpSrcset: '/images/portfolio-preview-640.webp 640w, /images/portfolio-preview.webp 1200w',
+      sizes: '(max-width: 900px) 344px, 540px'
+    },
+    'images/PizzaHouse.png': {
+      w: 922, h: 444,
+      webpSrcset: '/images/PizzaHouse-640.webp 640w, /images/PizzaHouse.webp 922w',
+      sizes: '(max-width: 900px) 344px, 540px'
+    },
+    'media/Screenshot-2026-12-15-080114.png': {
+      w: 1902, h: 902,
+      webpSrcset: '/media/Screenshot-2026-12-15-080114-680.webp 680w, /media/Screenshot-2026-12-15-080114.webp 1902w',
+      sizes: '(max-width: 900px) 344px, 540px'
+    },
+    'media/Screenshot-2026-12-15-080333.png': {
+      w: 1917, h: 911,
+      webpSrcset: '/media/Screenshot-2026-12-15-080333-680.webp 680w, /media/Screenshot-2026-12-15-080333.webp 1917w',
+      sizes: '(max-width: 900px) 344px, 540px'
+    },
+    'media/ethical-hacking-workshop-certificate.jpg': {
+      w: 1600, h: 1172,
+      webpSrcset: '/media/ethical-hacking-workshop-certificate-720.webp 720w, /media/ethical-hacking-workshop-certificate.webp 1600w',
+      sizes: '(max-width: 900px) 346px, 430px'
+    },
+    'media/generative-ai-workshop-certificate.jpg': {
+      w: 1755, h: 1240,
+      webpSrcset: '/media/generative-ai-workshop-certificate-720.webp 720w, /media/generative-ai-workshop-certificate.webp 1755w',
+      sizes: '(max-width: 900px) 346px, 430px'
+    }
+  };
+
   function resolveMediaUrl(url) {
     if (!url) return '';
+    if (url.startsWith('/api/media/')) {
+      const fname = url.slice('/api/media/'.length).split('?')[0];
+      if (BUNDLED_MEDIA.has(fname)) return '/media/' + fname;
+      return HOME_API_BASE ? `${HOME_API_BASE}${url}` : url;
+    }
+    if (HOME_API_BASE && url.startsWith(HOME_API_BASE + '/api/media/')) {
+      const fname = url.slice((HOME_API_BASE + '/api/media/').length).split('?')[0];
+      if (BUNDLED_MEDIA.has(fname)) return '/media/' + fname;
+    }
     if (/^https?:\/\//i.test(url) || url.startsWith('data:')) return url;
-    if (url.startsWith('/api/') && HOME_API_BASE) return `${HOME_API_BASE}${url}`;
     return url.startsWith('/') ? url : '/' + url;
+  }
+
+  function buildPictureHtml(rawUrl, altText, opts = {}) {
+    const resolved = resolveMediaUrl(rawUrl);
+    const key = resolved.replace(/^\/+/, '');
+    const meta = IMAGE_META[key] || {};
+    const w = opts.width || meta.w || 1200;
+    const h = opts.height || meta.h || 675;
+    const attrs = [
+      `src="${escHtml(resolved)}"`,
+      `alt="${escHtml(altText || '')}"`,
+      `width="${w}"`,
+      `height="${h}"`,
+      'decoding="async"'
+    ];
+    if (opts.lazy) attrs.push('loading="lazy"');
+    if (opts.fetchpriority) attrs.push(`fetchpriority="${escHtml(opts.fetchpriority)}"`);
+    if (opts.onerror) attrs.push(`onerror="${opts.onerror}"`);
+    const imgTag = `<img ${attrs.join(' ')}>`;
+    if (meta.webpSrcset) {
+      const sizesAttr = meta.sizes ? ` sizes="${meta.sizes}"` : '';
+      return `<picture><source type="image/webp" srcset="${meta.webpSrcset}"${sizesAttr}>${imgTag}</picture>`;
+    }
+    return imgTag;
   }
 
   function setImgSrcSafe(img, rawUrl) {
@@ -619,7 +699,7 @@
         .map((p) => `
           <a class="uiv-corner-card" href="${escHtml(cleanHref(p.href || '#skills'))}">
             <span class="uiv-corner-kicker">${escHtml(p.kicker)}</span>
-            <h3>${escHtml(p.title)}</h3>
+            <p class="uiv-corner-title">${escHtml(p.title)}</p>
             <p class="uiv-corner-desc">${escHtml(p.description)}</p>
             <div class="uiv-go-corner" aria-hidden="true"><div class="uiv-go-arrow">→</div></div>
           </a>`)
@@ -714,7 +794,7 @@
           flagEl.innerHTML = `
             <div class="pd-flagship-grid">
               <div class="pd-media contain" style="background:#0b1120;">
-                <img src="${escHtml(resolveMediaUrl(flag.image_url || 'images/CampusSync.svg'))}" alt="${escHtml(flag.title)}" width="800" height="450">
+                ${buildPictureHtml(flag.image_url || 'images/CampusSync.svg', `${flag.title} — ${flag.category_label || 'Featured Project'}`, { width: 800, height: 450, lazy: false, fetchpriority: 'high' })}
               </div>
               <div style="display:flex;flex-direction:column;gap:12px;">
                 <div class="pd-meta-row">
@@ -739,7 +819,7 @@
         projectsGrid.innerHTML = gridItems
           .map((p) => {
             const media = p.image_url
-              ? `<img src="${escHtml(resolveMediaUrl(p.image_url))}" alt="${escHtml(p.title)}" loading="lazy">`
+              ? buildPictureHtml(p.image_url, `${p.title} — ${p.category_label || 'Project'}`, { lazy: true })
               : `<div class="pd-auto-cover" style="--pcat:${escHtml(p.accent_color || '#10b981')}">
                    <div class="pd-auto-top"><div class="pd-win-dots" aria-hidden="true"><span></span><span></span><span></span></div><span class="pd-auto-code">${escHtml(p.cover_code_tag || (p.tags || []).slice(0, 2).join(' · '))}</span></div>
                    <div class="pd-auto-mid"><span class="pd-auto-monogram">${escHtml(p.cover_monogram || 'AR')}</span><div><strong>${escHtml(p.title)}</strong><small>${escHtml(p.category_label)}</small></div></div>
@@ -795,12 +875,17 @@
     const grid = $('.certs-grid');
     if (!grid || !data || !Array.isArray(data.certificates) || !data.certificates.length) return;
     grid.innerHTML = data.certificates
-      .map((c) => {
+      .map((c, idx) => {
         const tagsHtml = (c.tags || []).map((t) => `<span class="tag">${escHtml(t)}</span>`).join('');
+        const picHtml = buildPictureHtml(c.image_url, `Certificate of Participation for ${c.title} by ${c.issuer}`, {
+          lazy: idx > 0,
+          fetchpriority: idx === 0 ? 'high' : '',
+          onerror: "this.closest('.cert-preview').classList.add('img-err')"
+        });
         return `
           <article class="card cert-card reveal in">
-            <button class="cert-preview" type="button" aria-label="View certificate full size">
-              <img src="${escHtml(resolveMediaUrl(c.image_url))}" alt="${escHtml(c.title)}" loading="lazy" onerror="this.parentElement.classList.add('img-err')">
+            <button class="cert-preview" type="button" aria-label="Tap to enlarge — ${escHtml(c.title)} certificate">
+              ${picHtml}
               <span class="cert-zoom-tag">Tap to enlarge</span>
               <span class="cert-offline-note">Certificate photo loads here when online / deployed.</span>
             </button>

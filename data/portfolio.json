@@ -21,7 +21,7 @@
       "whatsapp_number": "919328976260",
       "whatsapp_note": "Chat on WhatsApp · Deesa, Gujarat",
       "location_text": "Deesa, Gujarat, India",
-      "linkedin_url": "https://linkedin.com/in/akash-raval-a04809398/",
+      "linkedin_url": "https://www.linkedin.com/in/akash-raval-a04809398",
       "linkedin_name": "Akash Raval",
       "linkedin_avatar": "images/Akash.jpg",
       "linkedin_headline": "Full Stack Intern · Telent AI",
@@ -100,7 +100,7 @@
         "title": "BCA at HNGU",
         "description": "Smt. B.K. Mehta I.T. Centre, Palanpur (2024–2027, CGPA 7.43), collaborative project work & goals.",
         "link_text": "Read About Me →",
-        "href": "about.html",
+        "href": "/about",
         "sort_order": 1,
         "is_active": true
       },
@@ -110,7 +110,7 @@
         "title": "Skills Matrix",
         "description": "Python, Flask, MySQL, Java, C#, .NET, C, PHP, JavaScript, HTML5, CSS3, Git & GitHub.",
         "link_text": "Explore Skills →",
-        "href": "about.html#skills",
+        "href": "/about#skills",
         "sort_order": 2,
         "is_active": true
       },
@@ -120,7 +120,7 @@
         "title": "Certificates",
         "description": "2-Day Ethical Hacking Workshop — issued by Dept. of Computer & IT, HNGU (March 2026).",
         "link_text": "View Certificates →",
-        "href": "certificates.html",
+        "href": "/certificates",
         "sort_order": 3,
         "is_active": true
       },
@@ -130,7 +130,7 @@
         "title": "Resume & PDF",
         "description": "Role-tailored Python Developer & Web Developer resumes with instant PDF download & print.",
         "link_text": "Open Resume →",
-        "href": "resume.html",
+        "href": "/resume",
         "sort_order": 4,
         "is_active": true
       }
@@ -177,7 +177,7 @@
       "whatsapp_number": "919328976260",
       "whatsapp_note": "Chat on WhatsApp · Deesa, Gujarat",
       "location_text": "Deesa, Gujarat, India",
-      "linkedin_url": "https://linkedin.com/in/akash-raval-a04809398/",
+      "linkedin_url": "https://www.linkedin.com/in/akash-raval-a04809398",
       "linkedin_name": "Akash Raval",
       "linkedin_avatar": "images/Akash.jpg",
       "linkedin_headline": "Full Stack Intern · Telent AI",
@@ -229,7 +229,7 @@
         "kicker": "Team & Internship",
         "title": "Telent AI & CampusSync",
         "description": "Building EDUSPEARE at Telent AI (Nov 2026) and collaborative CampusSync ERP.",
-        "href": "projects.html",
+        "href": "/projects",
         "sort_order": 3,
         "is_active": true
       },
@@ -793,7 +793,7 @@
           "Security Auditing",
           "Secure Coding"
         ],
-        "credential_url": "https://linkedin.com/in/akash-raval-a04809398/",
+        "credential_url": "https://www.linkedin.com/in/akash-raval-a04809398",
         "credential_label": "View on LinkedIn ↗",
         "sort_order": 1,
         "is_active": true
@@ -830,7 +830,7 @@
         "role_headline": "Python Developer / Backend Developer Intern Candidate",
         "contact_line": "Deesa, Banaskantha, Gujarat, India | +91 93289 76260 | akashraval3709@gmail.com",
         "github_url": "https://github.com/akashraval3709-prog",
-        "linkedin_url": "https://linkedin.com/in/akash-raval-a04809398/",
+        "linkedin_url": "https://www.linkedin.com/in/akash-raval-a04809398",
         "summary_text": "BCA Semester 6 student with a practical interest in software development and Python backend development. Co-developed CampusSync, a College ERP web application, in a two-person team using Python, Flask and MySQL, and have built REST APIs with Flask. Working knowledge of OOP, SQL and Git/GitHub. Eager to learn and contribute to real-world development projects as an intern.",
         "skills_text": "Programming: Python, SQL, JavaScript · Backend: Flask, FastAPI, REST API development · Database: MySQL · Tools & Deployment: Git, GitHub, Railway, VS Code\nBasic Knowledge: OOP, Jinja2, session handling, authentication fundamentals, exception handling, file handling, JSON, HTTP, HTML, CSS",
         "skills_lines": [
@@ -873,7 +873,7 @@
         "role_headline": "Web Developer / Full Stack Web Developer Intern Candidate",
         "contact_line": "Deesa, Banaskantha, Gujarat, India | +91 93289 76260 | akashraval3709@gmail.com",
         "github_url": "https://github.com/akashraval3709-prog",
-        "linkedin_url": "https://linkedin.com/in/akash-raval-a04809398/",
+        "linkedin_url": "https://www.linkedin.com/in/akash-raval-a04809398",
         "summary_text": "BCA Semester 6 student with a practical interest in web and full stack development. Worked with a teammate on both the frontend and backend of CampusSync, a College ERP built with Python, Flask and MySQL, and have built responsive pages with HTML, CSS and JavaScript. Working knowledge of Flask REST APIs and Git/GitHub.",
         "skills_text": "Frontend: HTML, CSS, JavaScript, responsive layouts · Backend: Python, Flask, FastAPI, REST APIs · Database: MySQL, SQL · Tools: Git, GitHub, Railway, VS Code",
         "skills_lines": [

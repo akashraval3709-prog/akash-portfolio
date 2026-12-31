@@ -27,8 +27,10 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" type="image/webp" href="/images/Akash-studio.webp" fetchpriority="high">
-  <link rel="stylesheet" href="/css/style.css?v=13">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fira+Code:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fira+Code:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="preload" as="image" type="image/webp" imagesrcset="/images/Akash-studio-600.webp 600w, /images/Akash-studio.webp 896w" imagesizes="(max-width: 900px) 340px, 420px" fetchpriority="high">
+  <link rel="stylesheet" href="/css/style.css?v=14">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -223,7 +225,7 @@
           <div class="hero-portrait-card">
             <div class="hero-portrait-frame">
               <picture>
-                <source type="image/webp" srcset="/images/Akash-studio.webp">
+                <source type="image/webp" srcset="/images/Akash-studio-600.webp 600w, /images/Akash-studio.webp 896w" sizes="(max-width: 900px) 340px, 420px">
                 <img class="is-headshot" id="home-portrait-img" src="/images/Akash-studio.jpg" alt="Studio portrait of Python and Full-Stack Web Developer Akash Raval in a navy shirt" width="896" height="1200" fetchpriority="high" decoding="async">
               </picture>
             </div>
@@ -466,6 +468,6 @@
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="/js/main.js?v=6" defer></script>
+  <script src="/js/main.js?v=7" defer></script>
 </body>
 </html>

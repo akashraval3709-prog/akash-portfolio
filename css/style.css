@@ -3,7 +3,7 @@
    4 Refined Themes · Unique Contrasting Footer · Uiverse Tactile & 3D Book Cards
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fira+Code:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+/* Google Fonts loaded non-blockingly via HTML <link> for faster FCP/LCP */
 
 /* --------------------------------------------------------------------------
    1. FOUR REFINED THEME TOKENS (Light, Dark, Cyber Green, Midnight Purple)
@@ -1259,7 +1259,8 @@ a { color: inherit; }
   transition: color 0.3s ease-out;
 }
 
-.uiv-corner-card h3 {
+.uiv-corner-card h3,
+.uiv-corner-card .uiv-corner-title {
   font-family: var(--f-serif);
   font-size: 19px;
   font-weight: 600;
@@ -1280,9 +1281,11 @@ a { color: inherit; }
 
 .uiv-corner-card:hover .uiv-corner-kicker,
 .uiv-corner-card:hover h3,
+.uiv-corner-card:hover .uiv-corner-title,
 .uiv-corner-card:hover .uiv-corner-desc,
 .uiv-corner-card:focus-visible .uiv-corner-kicker,
 .uiv-corner-card:focus-visible h3,
+.uiv-corner-card:focus-visible .uiv-corner-title,
 .uiv-corner-card:focus-visible .uiv-corner-desc {
   color: var(--ac-ink);
 }

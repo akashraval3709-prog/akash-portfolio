@@ -26,7 +26,10 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="/css/style.css?v=13">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fira+Code:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Fira+Code:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=JetBrains+Mono:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"></noscript>
+  <link rel="preload" as="image" type="image/webp" imagesrcset="/media/ethical-hacking-workshop-certificate-720.webp 720w, /media/ethical-hacking-workshop-certificate.webp 1600w" imagesizes="(max-width: 900px) 346px, 430px" fetchpriority="high">
+  <link rel="stylesheet" href="/css/style.css?v=14">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -93,16 +96,19 @@
       <div class="wrap">
         <div class="certs-grid">
           <article class="card cert-card reveal">
-            <button class="cert-preview" type="button" aria-label="View certificate full size">
-              <img
-                src="/media/ethical-hacking-workshop-certificate.jpg"
-                alt="Certificate of Participation for 2-Day Ethical Hacking Workshop at HNGU, March 13-14, 2026"
-                width="1600"
-                height="1172"
-                fetchpriority="high"
-                decoding="async"
-                onerror="this.parentElement.classList.add('img-err')"
-              >
+            <button class="cert-preview" type="button" aria-label="Tap to enlarge — 2-Day Ethical Hacking Workshop certificate">
+              <picture>
+                <source type="image/webp" srcset="/media/ethical-hacking-workshop-certificate-720.webp 720w, /media/ethical-hacking-workshop-certificate.webp 1600w" sizes="(max-width: 900px) 346px, 430px">
+                <img
+                  src="/media/ethical-hacking-workshop-certificate.jpg"
+                  alt="Certificate of Participation for 2-Day Ethical Hacking Workshop at HNGU, March 13-14, 2026"
+                  width="1600"
+                  height="1172"
+                  fetchpriority="high"
+                  decoding="async"
+                  onerror="this.closest('.cert-preview').classList.add('img-err')"
+                >
+              </picture>
               <span class="cert-zoom-tag">Tap to enlarge</span>
               <span class="cert-offline-note">
                 Real certificate photo (`media/ethical-hacking-workshop-certificate.jpg`) loads here automatically when online / deployed.
@@ -129,16 +135,19 @@
           </article>
 
           <article class="card cert-card reveal">
-            <button class="cert-preview" type="button" aria-label="View certificate full size">
-              <img
-                src="/media/generative-ai-workshop-certificate.jpg"
-                alt="Certificate of Participation for Generative AI Workshop by Creart Solutions and BKDKM College, August 8, 2026"
-                width="1755"
-                height="1240"
-                loading="lazy"
-                decoding="async"
-                onerror="this.parentElement.classList.add('img-err')"
-              >
+            <button class="cert-preview" type="button" aria-label="Tap to enlarge — Generative AI Workshop certificate">
+              <picture>
+                <source type="image/webp" srcset="/media/generative-ai-workshop-certificate-720.webp 720w, /media/generative-ai-workshop-certificate.webp 1755w" sizes="(max-width: 900px) 346px, 430px">
+                <img
+                  src="/media/generative-ai-workshop-certificate.jpg"
+                  alt="Certificate of Participation for Generative AI Workshop by Creart Solutions and BKDKM College, August 8, 2026"
+                  width="1755"
+                  height="1240"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.closest('.cert-preview').classList.add('img-err')"
+                >
+              </picture>
               <span class="cert-zoom-tag">Tap to enlarge</span>
               <span class="cert-offline-note">
                 Real certificate photo (`media/generative-ai-workshop-certificate.jpg`) loads here automatically when online / deployed.
@@ -236,7 +245,7 @@
     <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close">✕</button>
     <span class="lightbox-hint">Tap the image to zoom in or out</span>
     <div class="lightbox-scroll" id="lightbox-scroll">
-      <img id="lightbox-img" alt="Ethical Hacking Workshop certificate, full size">
+      <img id="lightbox-img" alt="Certificate full-size preview" width="1600" height="1172">
     </div>
   </div>
 
@@ -304,6 +313,6 @@
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="/js/main.js?v=6" defer></script>
+  <script src="/js/main.js?v=7" defer></script>
 </body>
 </html>
